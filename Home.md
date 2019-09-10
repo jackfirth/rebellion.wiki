@@ -10,11 +10,13 @@ The [`rebellion/type`][rebellion-type] module is useful when clients need to def
 
 ## Script to find Rebellion clients
 
-[This script][rebellion-clients-script] finds all of the packages that directly depend on Rebellion.
+[This script][rebellion-clients-script] finds all of the packages that directly depend on Rebellion. As of September 2019, the only two client packages are [`chess`][chess-package] and [`rpn`][rpn-package].
 
+[chess-package]: https://pkgs.racket-lang.org/package/chess
 [metapict-types]: https://github.com/soegaard/metapict/blob/master/metapict/structs.rkt
 [rebellion-clients-script]: https://gist.github.com/jackfirth/a6f4cc0631d08206aa772770c080bb02
 [rebellion-type]: https://docs.racket-lang.org/rebellion/Data_Types.html
 [remacs-types]: https://github.com/soegaard/remacs/blob/master/representation.rkt
+[rpn-package]: https://pkgs.racket-lang.org/package/rpn
 [scribble-types]: https://github.com/racket/scribble/blob/master/scribble-lib/scribble/struct.rkt
 [scribble-types-core]: https://github.com/racket/scribble/blob/master/scribble-lib/scribble/core.rkt
